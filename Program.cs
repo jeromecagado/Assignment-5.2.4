@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            string input = "RADAR";
+            string input = "ADA";
+            string input2 = "RACECAR";
             int l = 0;
             int r = input.Length - 1;
             Console.WriteLine($"{input} is {(IsPalindrome(input, l, r) ? "a palindrome" : "not a palindrome")}");
@@ -12,7 +13,7 @@
 
         static bool IsPalindrome(string word, int L, int R)
         {
-            if (L == R)
+            if (L >= R)
             {
                 return true;
             }
